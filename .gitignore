@@ -1,0 +1,6 @@
+.DS_Store
+*.exe
+mygrep
+go-grep-example
+go-grep-step2
+go-grep-step3
